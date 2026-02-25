@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<div class="container mt-5">
+  <div class="row">
+   <aside class="col-md-3">
+  <div class="card shadow-sm p-3 mb-4">
+    <h5 class="mb-3">Price</h5>
+
+    <input id="minPrice" class="form-control mb-2" value="0">
+    <input id="maxPrice" class="form-control mb-2" value="1000">
+
+    <input id="priceRange" type="range" min="0" max="1000" value="1000">
+
+    <div class="d-flex justify-content-between">
+      <span id="minValue">$0</span>
+      <span id="maxValue">$1000</span>
+    </div>
+  </div>
+
+  <div class="card shadow-sm p-3 mb-4">
+    <h5 class="mb-3">Category</h5>
+
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="electronics">
+      <label class="form-check-label">Electronics</label>
+    </div>
+
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="jewelery">
+      <label class="form-check-label">Jewelery</label>
+    </div>
+  </div>
+
+  <div class="card shadow-sm p-3">
+    <h5 class="mb-3">Gender</h5>
+
+    <div class="form-check">
+      <input class="form-check-input gender-filter" type="checkbox" value="men">
+      <label class="form-check-label">Male</label>
+    </div>
+
+    <div class="form-check">
+      <input class="form-check-input gender-filter" type="checkbox" value="women">
+      <label class="form-check-label">Female</label>
+    </div>
+  </div>
+</aside>
+
+    <section class="col-md-9">
+      <div class="row" id="products"></div>
+    </section>
+  </div>
+</div>
+<div id="footer"></div>
+
+<script type="module">
+  import { renderNavbar } from "./js/components/navbar.js";
+  import { renderFooter } from "./js/components/footer.js";
+
+  document.getElementById("navbar").innerHTML = renderNavbar();
+  document.getElementById("footer").innerHTML = renderFooter();
+
+  // document.getElementById("logoutBtn")?.addEventListener("click", () => {
+   
+  //   location.href = "login.html";
+  // });
+</script>
+<script type="module" src="js/productsPage.js"></script>
+</body>
+</html>

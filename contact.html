@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<main class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-7">
+
+      <!-- Header -->
+      <div class="text-center mb-5">
+        <h1 class="fw-bold">Let’s talk 👋</h1>
+        <p class="text-muted fs-5">
+          Have a question or need help? We’d love to hear from you.
+        </p>
+      </div>
+
+      <!-- Contact Cards -->
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4">
+              <div class="fs-1 mb-3">📧</div>
+              <h5>Email Us</h5>
+              <p class="text-muted mb-2">
+                Send us an email anytime
+              </p>
+              <a href="mailto:support@ourshop.com"
+                 class="fw-semibold text-decoration-none">
+                support@ourshop.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4">
+              <div class="fs-1 mb-3">📞</div>
+              <h5>Call Us</h5>
+              <p class="text-muted mb-2">
+                We’re available during working hours
+              </p>
+              <span class="fw-semibold">
+                01713287537
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</main>
+<div id="footer"></div>
+
+<script type="module">
+  import { renderNavbar } from "./js/components/navbar.js";
+  import { renderFooter } from "./js/components/footer.js";
+
+  document.getElementById("navbar").innerHTML = renderNavbar();
+  document.getElementById("footer").innerHTML = renderFooter();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+:root {
+  --dark: #213C51;
+  --primary: #6594B1;
+  --accent: #DDAED3;
+  --light: #EEEEEE;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--light);
+  padding-top:40px;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: var(--dark) !important;
+  height: 70px;
+}
+
+/* Main layout */
+main {
+  flex: 1;
+}
+
+/* Hero */
+.hero-section {
+  min-height: calc(100vh - 70px);
+  background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1523275335684-37898b6baf30");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: var(--dark);
+  padding: 30px 0;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--dark);
+}
+
+.btn-success {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #000;
+}

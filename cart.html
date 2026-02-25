@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<div class="container mt-5">
+  <div id="cartContainer"></div>
+  <h5>Total: <span id="total"></span></h5>
+</div>
+<!-- <div id="footer"></div> -->
+
+<script type="module" src="js/cartView.js"></script>
+<!-- <script type="module">
+  import { renderNavbar } from "./js/components/navbar.js";
+  navbar.innerHTML = renderNavbar();
+</script> -->
+<script type="module">
+  import { renderNavbar } from "./js/components/navbar.js";
+  import { renderFooter } from "./js/components/footer.js";
+
+  navbar.innerHTML = renderNavbar();
+  // footer.innerHTML = renderFooter();
+</script>
+
+</body>
+</html>

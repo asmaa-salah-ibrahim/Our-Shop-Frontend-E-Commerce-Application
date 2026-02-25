@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyShop | Home</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<main>
+<section class="hero-section d-flex align-items-center text-white">
+  <div class="container text-center">
+
+  
+
+    <h1 class="hero-title mb-3">
+      Smart Shopping Starts Here
+    </h1>
+
+    <p class="hero-subtitle mb-4">
+      High quality products, curated for modern life.
+    </p>
+
+    <div class="d-flex justify-content-center gap-3">
+      <a href="products.html" class="btn btn-primary btn-lg px-5">
+        Shop Now
+      </a>
+      <a href="contact.html" class="btn btn-outline-light btn-lg px-5">
+        Contact Us
+      </a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<div id="footer"></div>
+
+<script type="module">
+  import { renderNavbar } from "./js/components/navbar.js";
+  import { renderFooter } from "./js/components/footer.js";
+
+  navbar.innerHTML = renderNavbar();
+  footer.innerHTML = renderFooter();
+
+//   document.getElementById("logoutBtn")?.addEventListener("click", () => {
+//  localStorage.removeItem("currentUser");
+//     location.href = "login.html";
+//   });
+</script>
+
+</body>
+</html>

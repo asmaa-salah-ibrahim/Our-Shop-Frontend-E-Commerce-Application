@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<div id="navbar"></div>
+
+<main class="container my-5">
+  <div class="row align-items-start " id="productContainer">
+    
+  </div>
+</main>
+
+<div id="footer"></div>
+
+<script type="module">
+  import { renderNavbar } from "./js/components/navbar.js";
+  import { renderFooter } from "./js/components/footer.js";
+
+  navbar.innerHTML = renderNavbar();
+  footer.innerHTML = renderFooter();
+
+  const product = JSON.parse(localStorage.getItem("viewProduct"));
+
+  if (!product) {
+    document.getElementById("productContainer").innerHTML =
+      "<p class='text-danger'>No product selected</p>";
+  } else {
+    document.getElementById("productContainer").innerHTML = `
+      <div class="col-md-5 text-center ">
+        <img src="${product.image}" class="img-fluid"
+             style="max-height:400px;object-fit:contain">
+      </div>
+
+      <div class="col-md-7">
+        <h3 class="fw-bold">${product.title}</h3>
+        <h4 class="text-success my-3">$${product.price}</h4>
+        <p class="text-muted">${product.description}</p>
+
+        <button class="btn btn-primary mt-3"
+          onclick='addToCart(${JSON.stringify(product)})'>
+          Add to Cart
+        </button>
+      </div>
+    `;
+  }
+</script>
+<script type="module" src="js/cart.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
